@@ -1,0 +1,5 @@
+MuthuKumaran 23 170 52.5 Madurai
+Vinoth 22 165.5 63.7 Theni
+Abinesh 23 168 57 Trinelveni
+GokulPrabhu 24 171 61.7 Trichy
+Joseph 19 164 48 Chennai
